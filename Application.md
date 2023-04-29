@@ -6,3 +6,7 @@
 * **Shopping**  
    -Link to Online Shopping Mall  
    -Find Nearby Convenience Stores
+
+# 1. Searching Recipes
+# 2. My Fridge
+# 3. Shopping
