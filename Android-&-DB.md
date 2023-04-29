@@ -3,8 +3,8 @@
 * Android Studio Bumblebee | 2021.1.1 Patch 2
 
 ## Application Version
-* minSdkVersion
-* targetSdkVersion
+* minSdkVersion 16
+* targetSdkVersion 30
 
 # Database
 ## SharedPreferences
