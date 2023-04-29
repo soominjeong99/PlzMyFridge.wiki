@@ -5,4 +5,4 @@ Plz My Fridge is an application to provide various recipes that can be made by w
 //team_proposal_semi_final(13p)
 
 # Key Features
-//final presentation(44p)
+//final presentation(16p)
