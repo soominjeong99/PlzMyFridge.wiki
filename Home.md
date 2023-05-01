@@ -6,3 +6,8 @@ Plz My Fridge is an application to provide various recipes that can be made by w
 
 # Key Features
 //final presentation(16p)
+1. Get recipes that you can really make
+2. Save Money
+3. Check and manage what's in my refrigerator
+4. Buy ingredients you need quickly
+5. Advanced cooking life
