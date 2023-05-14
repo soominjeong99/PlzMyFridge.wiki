@@ -6,7 +6,8 @@ Users can check and manage what's in their refrigerator. Moreover, they can purc
 There are many applications that provide recipes.  
 But, sadly, if you do not have ingredients used in recipe in the refrigerator, you cannot make a dish right away.  
 
-Using this application, you don't have to spend extra money to buy the ingredients. Just enter the ingredients in the refrigerator and it will provide a recipe based on them.
+Using this application, you don't have to spend extra money to buy the ingredients.  
+Just enter the ingredients in the refrigerator and it will provide a recipe based on them.
 
 
 # Key Features
