@@ -33,6 +33,7 @@
 ### What are we using for SharedPreferences?
 * Save simple data such as utensils and ingredients in the refrigerator
 * Match ingredients to the recipes for cooking
-* Check which utensils and ingredients users have
+* Check which utensils and ingredients users have  
+-> If these information recorded to app, it will be maintained until xml files are deleted
 * Freely enter data regardless of the network for managing personal and small data such as user's refrigerator ingredients and kitchen utensils
 
