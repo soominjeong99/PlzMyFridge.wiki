@@ -31,6 +31,9 @@
 > SharedPreferences has built-in support for primitive data types, such as boolean, float, int, long, and String. This makes it easy to store and retrieve data of different types.  
 
 ### What are we using for SharedPreferences?
+
+![shared](https://github.com/soominjeong99/PlzMyFridge/assets/79966717/00e3fa46-f465-4657-a349-a0122cbc3e91)
+
 * Save simple data such as utensils and ingredients in the refrigerator
 * Match ingredients to the recipes for cooking
 * Check which utensils and ingredients users have  
