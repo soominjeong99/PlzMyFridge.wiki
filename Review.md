@@ -13,11 +13,18 @@ After the app was created, my team checked if it was properly implemented accord
 
 ## Implementation of Technologies
 **1) Make UI and Interation**  
--> Using UI and Activity make application view  
+![adapter_code](https://github.com/soominjeong99/PlzMyFridge/assets/79966717/3216164f-89a2-43f4-b4ce-c0a07895a7da)
+-> _Using UI and Activity_ make application view  
+-> For search to ingredient or utensil and show up recipe which can use, we need to _adapter view and adapter code_ this code adapted each Activity for the task.  
+
+
 **2) Implementation of SharedPreferences**  
--> Using SharedPreferences to store user data of ingredients and utensils in application  
+![shared](https://github.com/soominjeong99/PlzMyFridge/assets/79966717/dd9c1166-de5e-4ee2-87d8-33dd28cd9e50)
+-> _Using SharedPreferences_ to store user data of ingredients and utensils in application  
+
 **3) Map API**  
--> Using MAP API display location of mart located near user on the map
+![map](https://github.com/soominjeong99/PlzMyFridge/assets/79966717/fa4e9584-6150-4d95-9962-41115cf13f30)
+-> Using _MAP API_ display location of mart located near user on the map
 
 
 ## Future improvements
